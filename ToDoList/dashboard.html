@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - Smart ToDo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+    <h2>Smart ToDo</h2>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="container">
+    <h1>Welcome to Your Dashboard</h1>
+    <p class="subtitle">Organize your day beautifully ✨</p>
+
+    <div class="task-input">
+      <input type="text" id="task-title" placeholder="Enter a new task">
+      <input type="date" id="task-date">
+      <button class="add-btn" onclick="addTask()">+ Add Task</button>
+    </div>
+
+    <div class="filters">
+      <button onclick="filterTasks('all')">All</button>
+      <button onclick="filterTasks('pending')">Pending</button>
+      <button onclick="filterTasks('completed')">Completed</button>
+    </div>
+
+    <ul id="task-list"></ul>
+    <p id="progress"></p>
+  </div>
+
+  <footer>
+    <p>Made with ❤️ by Gobika</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
